@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "LeetReview",
+  "description": "Keep a local Markdown revision checklist and save LeetCode problem statements.",
+  "version": "1.0.0",
+  "permissions": ["activeTab", "scripting"],
+  "action": {"default_popup": "popup.html", "default_title": "Mark for revision"},
+  "options_page": "folder.html",
+  "icons": {"16":"16.png","32":"32.png","48":"48.png","128":"128.png"}
+}

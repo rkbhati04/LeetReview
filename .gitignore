@@ -1,0 +1,11 @@
+# Personal checklist, statements and notes
+Revision/
+Revision.md
+Problems/
+
+# Local dependencies and editor settings
+node_modules/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
